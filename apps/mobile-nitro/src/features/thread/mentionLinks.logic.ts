@@ -35,6 +35,7 @@ const PROVIDER_CHIPS: Readonly<Record<string, { readonly accent?: string }>> = {
   codex: {},
   cursor: {},
   fx: {},
+  grapt: { accent: "#FF2494" },
   kiro: { accent: "#9046FF" },
   muse: { accent: "#0081fb" },
   opencode: {},
